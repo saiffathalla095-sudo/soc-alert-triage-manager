@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+soc_triage.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+soc_triage.db-wal
+soc_triage.db-shm
+*.db-journal
+.env
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
